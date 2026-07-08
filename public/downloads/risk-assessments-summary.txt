@@ -1,0 +1,4 @@
+VORA — Sample Placeholder Document
+
+This is a placeholder file standing in for "risk-assessments-summary" on the VORA demo website.
+Replace this file with the real document before going live.

@@ -1,0 +1,4 @@
+VORA — Sample Placeholder Document
+
+This is a placeholder file standing in for "adr-transport-certificate" on the VORA demo website.
+Replace this file with the real document before going live.
